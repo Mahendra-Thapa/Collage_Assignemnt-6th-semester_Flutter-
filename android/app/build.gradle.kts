@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.bibha.w_appapp"
+    namespace = "com.bibha.atmosferaapp"
     compileSdk = 34
     ndkVersion = "26.1.10909125" // Optional: match your Flutter installation
 
@@ -20,7 +20,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.bibha.w_appapp"
+        applicationId = "com.bibha.atmosferaapp"
         minSdk = 21
         targetSdk = 34
         versionCode = 1

@@ -1,10 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.bibha.w_appapp">
+    package="com.bibha.atmosferaapp">
 
     <uses-permission android:name="android.permission.INTERNET"/>
 
     <application
-        android:label="w_app"
+        android:label="atmosfera"
         android:icon="@mipmap/ic_launcher"
         android:name="${applicationName}">
 

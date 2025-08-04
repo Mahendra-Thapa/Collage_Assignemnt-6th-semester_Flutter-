@@ -1,4 +1,4 @@
-name: W_App
+name: atmosfera
 description: Flutter Weather app with Firebase Auth and Firestore.
 
 environment:
@@ -39,6 +39,7 @@ flutter:
   # flutter_launcher_icons config
   assets:
     - assets/icon/
+    - assets/
 
 flutter_icons:
   android: true

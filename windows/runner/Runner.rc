@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
-            VALUE "FileDescription", "w_app" "\0"
+            VALUE "FileDescription", "atmosfera" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "w_app" "\0"
+            VALUE "InternalName", "atmosfera" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
-            VALUE "OriginalFilename", "w_app.exe" "\0"
-            VALUE "ProductName", "w_app" "\0"
+            VALUE "OriginalFilename", "atmosfera.exe" "\0"
+            VALUE "ProductName", "atmosfera" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

@@ -1,4 +1,4 @@
-package com.bibha.w_appapp
+package com.bibha.atmosferaapp
 
 import io.flutter.embedding.android.FlutterActivity
 
